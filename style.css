@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1440px;
+    height: 96px;
+
+}
+
+.img {
+    width: 60px;
+    height: 28px;
+    /* box-shadow: 0px 4px 4px 0px #00000040; */
+    margin-left: 50px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 40px;
+    letter-spacing: 1%;
+    text-align: center;
+    margin-right: 560px;
+
+}
+
+.nav button {
+    width: 132px;
+    height: 48px;
+    border-radius: 4px;
+    background: #FD665E;
+    border: none;
+    color: #FFFFFF;
+
+
+}
+
+.hero {
+    height: 100vh;
+}
+
+.hero h1 {
+    width: 870px;
+    height: 224px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 112px;
+    line-height: 100%;
+    letter-spacing: -4%;
+    margin-left: 165px;
+    margin-bottom: 45px;
+
+}
+
+.hero span {
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 112px;
+    line-height: 100%;
+    letter-spacing: -4%;
+    color: #FD665E;
+
+}
+
+.text p {
+    width: 290px;
+    height: 130px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+    margin-right: 55px;
+
+}
+
+.text button {
+    width: 190px;
+    height: 56px;
+    gap: 10px;
+    border-radius: 4px;
+    padding-top: 8px;
+    padding-right: 32px;
+    padding-bottom: 8px;
+    padding-left: 32px;
+    font-family: SF UI Display;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 40px;
+    letter-spacing: 1%;
+    text-align: center;
+    background: #FD665E;
+    border: none;
+    color: #FFFFFF;
+    margin-top: 50px;
+
+
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+
+.section1 {
+    height: 720px;
+
+}
+
+.section1 h2 {
+    margin-top: 64px;
+    width: 623px;
+    height: 120px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+    margin-left: 408px;
+
+}
+
+.card1 img {
+    width: 305px;
+    height: 432px;
+    margin-top: 40px;
+
+}
+
+.card1 {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.center2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 238px;
+}
+
+.section2 h2 {
+    width: 218px;
+    height: 120px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+    margin-bottom: 40px;
+    margin-left: 220px;
+}
+
+.center2 img {
+    width: 535px;
+    height: 610px;
+
+}
+
+.section2 {
+    height: 898px;
+
+}
+
+.text2 h3 {
+    width: 305px;
+    height: 26px;
+    font-family: SF UI Display;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.text2 p {
+    width: 305px;
+    height: 78px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.text3 h3 {
+    width: 305px;
+    height: 26px;
+    font-family: SF UI Display;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.text3 p {
+    width: 305px;
+    height: 52px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.text4 h3 {
+    width: 305px;
+    height: 26px;
+    font-family: SF UI Display;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.text4 p {
+    width: 305px;
+    height: 52px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1%;
+
+}
+
+.section2 h3 {
+    margin-bottom: 9px;
+
+}
+
+.section2 p {
+    margin-bottom: 48px;
+}
+
+.text4 button {
+    width: 190px;
+    height: 56px;
+    border-radius: 4px;
+    padding-top: 8px;
+    padding-right: 32px;
+    padding-bottom: 8px;
+    padding-left: 32px;
+    gap: 10px;
+    border: none;
+    background: #FD665E;
+    color: #FFFFFF;
+
+}
+
+.section3 {
+    height: 588px;
+
+}
+
+.center3 h2 {
+    width: 573px;
+    height: 120px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+    margin-left: 165px;
+
+}
+
+.center3 p {
+    width: 765px;
+    height: 255px;
+    font-family: SF UI Display;
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 160%;
+    letter-spacing: 1%;
+    margin-top: 40px;
+    margin-left: 510px;
+
+}
+
+.section4 {
+    height: 812px;
+
+}
+
+.center4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 123px;
+}
+
+.center4 img {
+    width: 497px;
+    height: 684px;
+
+}
+
+.text5 h2 {
+    width: 521px;
+    height: 180px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+
+}
+
+.text5 button {
+    margin-top: 34px;
+    width: 191px;
+    height: 56px;
+    border-radius: 4px;
+    padding-top: 8px;
+    padding-right: 32px;
+    padding-bottom: 8px;
+    padding-left: 32px;
+    gap: 10px;
+    font-family: SF UI Display;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 40px;
+    letter-spacing: 1%;
+    text-align: center;
+    border: none;
+    background: #FD665E;
+}
+
+.text5 span {
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+    color: #FD665E;
+
+}
+
+
+.section5 {
+    height: 343px;
+
+}
+
+.center5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center5 img {
+    padding: 0px 42px;
+    margin-top: 56px;
+    height: 57px;
+
+}
+
+.section5 h2 {
+    width: 374px;
+    height: 60px;
+    font-family: New York Extra Large;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 124%;
+    letter-spacing: -4%;
+    margin-left: 190px;
+
+}
+
+.footer {
+    height: 208px;
+
+
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.foot ul {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+    margin-left: 137px;
+}
+
+.foot ul li {
+    width: 77px;
+    height: 40px;
+    font-family: SF UI Display;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 40px;
+    letter-spacing: 1%;
+    text-align: center;
+
+}
+
+.foot img {
+    width: 60px;
+    height: 28px;
+    margin-right: 165px;
+}
